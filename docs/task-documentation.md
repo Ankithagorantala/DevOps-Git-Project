@@ -1,26 +1,42 @@
-# Task 4: Git Version Control Project
+# Task : Build a Version-Controlled DevOps Project with Git
 
-## Project Overview
-This project demonstrates Git and GitHub version control.
+## 1. Project Overview
+This project demonstrates the implementation of Git and GitHub version control practices for managing a DevOps project efficiently.
 
-## Tools Used
+## 2. Objective
+To implement version control using Git, manage multiple branches, collaborate through Pull Requests, and maintain project documentation.
+
+## 3. Tools and Technologies
 - Git
 - GitHub
-- VS Code
+- Visual Studio Code
+- Markdown
 
-## Branches Created
-- main
-- dev
-- feature
+## 4. Repository Initialization
+A local Git repository was created using `git init`. Project files were added, tracked, and committed using Git commands.
 
-## Tasks Completed
-1. Initialized Git repository.
-2. Created project files.
-3. Created dev and feature branches.
-4. Committed changes.
-5. Created and merged Pull Requests.
-6. Added .gitignore file.
-7. Created Git tag v1.0.
+## 5. Branch Management
+The following branches were created:
+- **main:** Maintains the main project version.
+- **dev:** Used for development activities.
+- **feature:** Used for implementing new features.
 
-## Conclusion
-Successfully completed a version-controlled DevOps project using Git and GitHub.
+## 6. Pull Requests and Integration
+Pull Requests were created and successfully merged:
+- feature → dev
+- dev → main
+
+This workflow demonstrates controlled code integration.
+
+## 7. Version Control Configuration
+- Created a `.gitignore` file to exclude unnecessary files.
+- Created and pushed the `v1.0` Git tag to mark the project release.
+
+## 8. Documentation and Screenshots
+Project details were documented using Markdown. Implementation screenshots were organized in the `screenshots` directory.
+
+## 9. Outcome
+Successfully implemented a Git-based version control workflow, including repository management, branching, commits, Pull Requests, merging, tagging, and documentation.
+
+## Author
+Ankitha Gorantala
